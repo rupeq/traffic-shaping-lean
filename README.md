@@ -4,6 +4,10 @@ Source code, exact rational certificates, and a Lean formalization for the finit
 
 Repository: [rupeq/traffic-shaping-lean](https://github.com/rupeq/traffic-shaping-lean).
 
+## Handoff scheduling
+
+[Transmission Budgets and Waiting Times for Hiding Sensor Activity Before a Handoff](handoff/README.md) includes a joint Lean check of the terminal-reserve game, the sharp one-start thresholds, the minimum-idle theorem, the optimal timer for uniform pairs and selected 32-slot calculations. The linked proof map gives the assumptions and build commands.
+
 ## Computational materials
 
 The `computations/` directory contains the original optimization code, 95 positive-delay primal/dual certificates, independent certificate checkers, exhaustive algorithm checks, and zero-delay and no-savings checks. See [the computational instructions](computations/README.md). The archived baseline verification and full regeneration of all 95 LP values completed successfully; those reports record their own source versions, checked domains, and environment. The GitHub workflow repeats the full reproduction on changes to these materials. The [first clean Linux reproduction](https://github.com/rupeq/traffic-shaping-lean/actions/runs/34526555754) also passed for all 95 values.
